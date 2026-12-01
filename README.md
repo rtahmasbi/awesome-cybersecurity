@@ -210,14 +210,14 @@ edgelabs.ai/blog/prompt-injection-detection-tools
 
 It runs on external url or LLAMA local url
 
-- models.litellm.ai
-- models.litellm.ai/providers
-- models.litellm.ai/models
+- https://models.litellm.ai/
+- https://models.litellm.ai/providers
+- https://models.litellm.ai/models
 
 
 
 
-
+# threat-research
 - https://insights-db.paloaltonetworks.com/knowledge-base/deserialization-threats/PAIT-ARV-100
 - https://blog.huntr.com/hunting-vulnerabilities-in-machine-learning-model-file-formats
 - https://huntr.com/
@@ -225,20 +225,9 @@ It runs on external url or LLAMA local url
 - https://huggingface.co/blog/pai-6-month
 - https://www.paloaltonetworks.com/blog/ai-security/prisma-airs-powering-secure-ai-innovation/
 - https://www.paloaltonetworks.com/ai-security/prisma-airs
-- https://www.paloaltonetworks.com/blog/ai-security/- beyond-jailbreaks-why-agentic-ai-needs-contextual-red-teaming/
+- https://www.paloaltonetworks.com/blog/ai-security/beyond-jailbreaks-why-agentic-ai-needs-contextual-red-teaming/
 - https://www.paloaltonetworks.com/blog/ai-security/can-your-ai-be-manipulated-into-generating-malware/
 - https://www.paloaltonetworks.com/cyberpedia/what-is-ai-red-teaming
-
-
-
-
-- https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/swe_bench
-
-
-- https://owasp.org/projects/benchmark
-
-- https://owasp.org/projects/penetration-testing-kit
-
 
 
 
